@@ -1,0 +1,50 @@
+Hashing:
+	It is a process of converting input data into fixed size,unique string of characters(numeric values).
+	* It is irreversible(one way function)
+	* same input always produces sameoutput hash values
+	*Irrespective of input length,hash value remains same length.
+	*If two different input produces same output, its known as collision.
+ 	 -we have two methods to prevent collision
+	1.Chaining-> stores multiple values in linkedlist/slices.
+	2.Open addressing-> stroes everything inside table itself.
+	*Hashing creates a unique signature for digital documents ensuring authencity.
+
+Encryption:
+	It is a process of converting plain text(original text) into cipher text(encrypted text), it hides the information.
+	Algorthims used are - Advanced Encryption Standard(AES), Rivest-Shamir-Adleman(RSA)	 
+Decryption:
+	  It is a process of converting encrypted data(cipher text) into plain text.Only authorised parties can able to perform decryption.
+For performing Encryption and Decryption we have two methods which are classified as 
+1.Symmetric key
+2.Asymmetric key
+Let us know about both symmetric and asymmetric keys.
+
+Symmetric key Encryption:
+	*Symmetric key encryption is a method where the same secret key is used for both encrypting and decrypting data.
+	*Uses one shared secret key for encryption and decryption.
+	*Very fast and efficient, suitable for large volumes of data.
+	*Requires a secure key-sharing mechanism, which can be a risk.
+	*Common algorithms include AES, DES, 3DES, Blowfish, and RC4.
+	*Widely used in file encryption, VPNs, databases, and secure storage systems.
+
+
+Asymmetric Key Encryption:
+	*Asymmetric key encryption uses a pair of keys a public key and a private key to secure data.
+	*Uses two keys: a public key for encryption and a private key for decryption.
+	*Eliminates the need to share a secret key, improving security.
+	*Slower and more resource-intensive compared to symmetric encryption.
+	*Common algorithms include RSA, ECC, Diffie-Hellman, ElGamal, and DSA.
+	*Commonly used in SSL/TLS, digital signatures, secure emails, and authentication systems. 
+ 
+What is the diference between Hashing and Encrypiton?
+	*Hashing only  converts data into unreadable output and it is not reversible, whereas Encryption is reversible even if convert the input data into unreadable output , 
+	   it can retirve the original input using key. 
+	*Hashing is uesd for verification and encryption is used for confidentiality.
+	*Hashing doesn't use any keys whereas encryption uses keys.
+	*Output size in hashing is fixed while in encryption the size of output is variable.
+
+ So if need to get the original data back we may use encryption , orelse  we just need to validate the data we may go with Hashing.
+
+	
+
+ 
